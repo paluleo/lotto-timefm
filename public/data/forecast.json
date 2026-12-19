@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "current",
-  "updated_at": "2026-12-13T04:19:47Z",
+  "status": "stale",
+  "updated_at": "2026-12-19T16:58:05Z",
   "source": {
     "name": "동행복권",
     "url": "https://www.dhlottery.co.kr/",
@@ -15,7 +15,7 @@
     "name": "EMA·출현 빈도 통계",
     "timesfm_used": false
   },
-  "message": "동행복권 공식 결과로 산출한 참고용 통계입니다. TimesFM은 사용하지 않으며 당첨 확률 향상은 검증되지 않았습니다.",
+  "message": "공식 데이터 갱신에 실패했습니다. 마지막 검증 자료만 표시하며 새 조합 생성은 중단합니다.",
   "target_round": 1255,
   "predicted_sum": {
     "point": 152.9,
