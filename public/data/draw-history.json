@@ -5,18 +5,18 @@
     "name": "동행복권",
     "url": "https://www.dhlottery.co.kr/",
     "api_url": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do",
-    "latest_round": 1254,
-    "latest_draw_date": "2026-12-12",
-    "verified_at": "2026-12-13T04:19:47Z",
+    "latest_round": 1256,
+    "latest_draw_date": "2026-12-26",
+    "verified_at": "2026-12-26T17:38:06Z",
     "history_verification": {
       "mode": "incremental",
       "full_history_verified_at": "2026-11-10T14:40:26Z",
-      "rechecked_first_round": 1191,
-      "rechecked_last_round": 1254,
-      "baseline_sha256": "bfddbad0f8ccffc0d9f382500471bffdf53580592a7984b6e145e271aa4cd524"
+      "rechecked_first_round": 1193,
+      "rechecked_last_round": 1256,
+      "baseline_sha256": "79ecc3c7f51af89dfbfe1fe096506fcb6594d04189e6430689c4c7aa8992a196"
     }
   },
-  "updated_at": "2026-12-13T04:19:52Z",
+  "updated_at": "2026-12-26T17:38:12Z",
   "raw_draws": [
     {
       "round": 1,
@@ -16319,7 +16319,33 @@
         43
       ],
       "bonus": 23
+    },
+    {
+      "round": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27
+    },
+    {
+      "round": 1256,
+      "date": "2026-12-26",
+      "numbers": [
+        9,
+        10,
+        15,
+        21,
+        23,
+        40
+      ],
+      "bonus": 28
     }
   ],
-  "count": 1254
+  "count": 1256
 }
